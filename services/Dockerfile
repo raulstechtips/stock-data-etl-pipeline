@@ -1,5 +1,5 @@
 # Build stage
-FROM python:3.12.8 AS builder
+FROM python:3.15.3 AS builder
 
 WORKDIR /usr/src/app
 
@@ -20,7 +20,7 @@ COPY pyproject.toml uv.lock ./
 RUN uv pip install --system --no-cache -r pyproject.toml
 
 # Runtime stage
-FROM python:3.12.8
+FROM python:3.15.3
 
 WORKDIR /usr/src/app
 
