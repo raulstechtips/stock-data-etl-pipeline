@@ -11,7 +11,7 @@ jobs:
     # Service containers for PostgreSQL and Redis - isolated services for tests
     services:
       postgres:
-        image: postgres:15-alpine
+        image: postgres:19-alpine
         env:
           POSTGRES_DB: test_db
           POSTGRES_USER: test_user
