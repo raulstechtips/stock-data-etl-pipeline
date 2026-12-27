@@ -48,7 +48,7 @@ services:
         command: ["/usr/src/app/scripts/entrypoint.worker.delta.sh"]
 
     db:
-        image: postgres:17.5
+        image: postgres:17.12
         ports:
             - 5432:5432
         volumes:
@@ -67,7 +67,7 @@ services:
         command: redis-server --appendonly yes --requirepass hello_django
 
     rabbitmq:
-        image: rabbitmq:4.2-management-alpine
+        image: rabbitmq:4.4-management-alpine
         ports:
             - 5672:5672
             - 15672:15672

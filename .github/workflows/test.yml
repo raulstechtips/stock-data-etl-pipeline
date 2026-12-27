@@ -55,7 +55,7 @@ jobs:
       - name: Set up Python 3.12
         uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          python-version: "3.15"
 
       - name: Install PostgreSQL system dependencies
         run: |
@@ -67,7 +67,7 @@ jobs:
       - name: Install uv with all available options
         uses: astral-sh/setup-uv@v7
         with:
-          version: "0.9.17"
+          version: "0.14.0"
           python-version: "3.12"
           working-directory: "services"
 
